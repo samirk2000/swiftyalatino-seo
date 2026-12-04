@@ -1220,4 +1220,34 @@
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://swiftyalatino.com/blog/guia-configurar-iptv-dispositivos-sin-cortes-2026.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://swiftyalatino.com/guias/ver-toluca-vs-cruz-azul-en-tv-2026-12-02/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://swiftyalatino.com/guias/ver-monterrey-vs-guadalajara-en-tv-2026-12-03/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://swiftyalatino.com/guias/ver-cruz-azul-vs-toluca-en-tv-2026-12-05/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://swiftyalatino.com/guias/ver-guadalajara-vs-monterrey-en-tv-2026-12-06/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
