@@ -1,39 +1,39 @@
-# Notas de tendencias — semana del 2026-11-30
+# Notas de tendencias — semana del 2026-12-07
 
 ## Mexico
-- sabah futbol klubu
-- sabah futbol klubu barcelona
 - futbol hoy
-- posiciones de sabah futbol klubu contra fc barcelona
+- futbol mexicano
 - futbol mx
-- liga mx tabla
-- liga mx partidos
+- futbol tv
+- futbol liga mx
 - la liga mx
+- liga mx final
 - liga mx hoy
+- partidos liga mx
 - partidos de liga mx
 
 ## España
-- sabah futbol klubu barcelona
-- sabah futbol klubu
 - futbol hoy
-- sabah futbol klubu contra barcelona
-- posiciones de sabah futbol klubu contra fc barcelona
+- barcelona futbol
+- madrid futbol
+- liga futbol
+- futbol sala
 - la liga mx
-- partidos liga mx
-- partidos de liga mx
+- la liga
 - liga mx hoy
-- posiciones de liga mx
+- partidos de liga mx
+- mexico liga mx
 
 ## Estados Unidos (hispanos)
-- sabah futbol klubu barcelona
-- sabah futbol klubu
 - futbol mexicano
 - futbol hoy
-- fc barcelona
+- futbol colombiano
+- futbol resultados
+- futbol mx
+- la liga
 - la liga mx
+- liga mx final
 - liga mx schedule
-- partidos liga mx
 - liga mx hoy
-- liga mx standings
 
-_Generado automaticamente el 2026-11-30T08:00:21_
+_Generado automaticamente el 2026-12-07T08:00:20_
