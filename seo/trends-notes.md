@@ -1,39 +1,39 @@
-# Notas de tendencias — semana del 2026-12-14
+# Notas de tendencias — semana del 2026-12-21
 
 ## Mexico
+- futbol americano
 - futbol hoy
-- final futbol
-- futbol cruz azul vs chivas
+- futbol femenil
 - futbol mexicano
-- futbol tv
-- final liga mx
-- la liga mx
-- final de la liga mx
-- la final de la liga mx
+- tenis futbol
 - liga mx femenil
+- liga femenil
+- la liga mx
+- final liga mx
+- final liga mx femenil
 
 ## España
 - futbol hoy
-- sabah futbol klubu
-- villarreal sabah futbol klubu
 - madrid futbol
+- futbol sala
+- futbol club barcelona
 - liga futbol
 - la liga mx
+- la liga
+- liga mx femenil
 - final liga mx
-- cruz azul
-- chivas
-- liga mx hoy
+- posiciones de liga mx
 
 ## Estados Unidos (hispanos)
-- futbol mexicano
-- sabah futbol klubu
-- villarreal sabah futbol klubu
 - futbol hoy
+- futbol resultados
+- futbol mexicano
+- futbol americano
 - futbol colombiano
+- liga femenil mx
 - la liga mx
 - la liga
-- final liga mx
+- liga mx final
 - chivas
-- chivas liga mx
 
-_Generado automaticamente el 2026-12-14T08:00:22_
+_Generado automaticamente el 2026-12-21T08:00:16_
